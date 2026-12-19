@@ -29,7 +29,7 @@ struct WartegModLabApp: App {
             RootTabView()
                 .task {
                     let context = sharedModelContainer.mainContext
-                    try? PersistenceController.ensureSeedDataset(in: context)
+                    _ = try? PersistenceController.ensureSeedDataset(in: context)
                 }
         }
         .modelContainer(sharedModelContainer)

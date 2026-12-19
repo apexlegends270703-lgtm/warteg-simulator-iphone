@@ -51,7 +51,7 @@ struct ValueEditorView: View {
                 HStack(spacing: 12) {
                     Button {
                         withAnimation(.easeInOut(duration: 0.2)) {
-                            viewModel.undoLastChange(in: modelContext)
+                            _ = viewModel.undoLastChange(in: modelContext)
                         }
                     } label: {
                         Image(systemName: "arrow.uturn.backward.circle")
@@ -273,7 +273,7 @@ struct ValueEditorView: View {
             HStack(spacing: 10) {
                 Button {
                     withAnimation(.easeInOut(duration: 0.2)) {
-                        viewModel.applyChanges(in: modelContext)
+                        _ = viewModel.applyChanges(in: modelContext)
                     }
                 } label: {
                     if viewModel.isSaving {
