@@ -1,0 +1,32 @@
+{
+  "datasetLabel": "Warteg Economy Test Dataset",
+  "isTestData": true,
+  "source": "Authorized Local Sample Data (NOT live App Store game memory)",
+  "schemaVersion": "1.0.0",
+  "cash": 5000,
+  "bank": 25000,
+  "income": 1000,
+  "expenses": 500,
+  "total_assets": 30000,
+  "categories": {
+    "revenue": {
+      "rice_plates": 650,
+      "beverages": 200,
+      "takeaway_orders": 150
+    },
+    "costs": {
+      "ingredients": 300,
+      "utilities": 120,
+      "packaging": 80
+    }
+  },
+  "researchMetadata": {
+    "targetApp": "Original Warteg Simulator (App Store)",
+    "directIntegration": false,
+    "sandboxCompliant": true,
+    "notes": [
+      "Sample JSON clearly marked as test data for inspector and analytics workflows.",
+      "Modify or replace using authorized user exports via Apple Document Picker."
+    ]
+  }
+}

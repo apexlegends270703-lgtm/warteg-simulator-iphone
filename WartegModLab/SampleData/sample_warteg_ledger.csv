@@ -1,0 +1,6 @@
+day,category,cash,bank,income,expenses,notes
+1,TEST_DATA_BASELINE,5000,25000,1000,500,"Initial authorized local test baseline"
+2,TEST_DATA_SIMULATION,5500,25000,1150,650,"Simulated lunch rush study"
+3,TEST_DATA_SIMULATION,6100,25500,1300,700,"Simulated beverage add-on scenario"
+4,TEST_DATA_SIMULATION,5800,26200,950,550,"Simulated supplier restock day"
+5,TEST_DATA_SIMULATION,6400,26500,1400,500,"Simulated weekend catering order"
